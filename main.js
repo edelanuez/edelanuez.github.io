@@ -31,6 +31,7 @@
     return `<${tag} class="print"${href}>
       <span class="n">plate ${String(i + 1).padStart(2, "0")}</span>${r.link ? '<span class="go">↗</span>' : ""}
       <h4>${esc(r.title)}</h4><p>${esc(r.blurb)}</p>
+      ${r.paper ? `<p class="paper">The most up-to-date version of this work can be found <a href="${esc(r.paper)}" target="_blank" rel="noopener">here ↗</a>.</p>` : ""}
       <div class="tags">${(r.tags || []).map(t => `<span>${esc(t)}</span>`).join("")}</div>
     </${tag}>`;
   }).join("");

@@ -33,7 +33,8 @@ window.SITE = {
       title: "stochastic processes for middle-mile logistics",
       blurb: "With Profs. Mark Lewis and Jamol J. Pender at Cornell: stochastic models and control policies for which arriving trucks a fulfillment center should admit to its loading bays. The dock is modeled as a finite-capacity Erlang-A (M/M/c/K+M) queue with blocking and driver abandonment.",
       tags: ["stochastic processes", "queueing theory", "Erlang-A", "continuous-time markov chains", "admission control", "stationary distributions"],
-      link: ""
+      link: "",
+      paper: "assets/papers/Inbound-Truck-Arrivals-at-a-Fulfillment-Center-A-Stochastic-Model.pdf"
     },
     {
       title: "reinforcement learning for building energy control",
@@ -45,7 +46,8 @@ window.SITE = {
       title: "topology, optimal transport & redistricting",
       blurb: "With the MGGG Redistricting Lab: applying the Mapper algorithm and Gromov–Wasserstein distances to study gerrymandering, as part of data-science work for civil rights.",
       tags: ["topological data analysis", "Mapper", "Gromov–Wasserstein", "optimal transport", "clustering", "social choice"],
-      link: ""
+      link: "",
+      paper: "assets/papers/Mapper-Graphs-for-Voting-Analysis.pdf"
     },
     {
       title: "spatial environmental risk (PFAS)",

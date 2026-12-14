@@ -282,3 +282,6 @@ figcaption .note{display:block;font:italic 300 14px/1.45 var(--serif);color:var(
 .reason{margin:16px 0 0;font-size:1.1rem;font-weight:300}
 .reason span{font:12px var(--mono);letter-spacing:.08em;color:var(--muted);margin-right:6px}
 .media-item h3 em{font-style:italic;color:var(--muted)}
+.print .paper{font-size:.9rem;margin:-6px 0 16px;color:rgba(238,242,244,.9)}
+.print .paper a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.print .paper a:hover{color:var(--sens)}
